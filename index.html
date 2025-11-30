@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kesha Fresh</title>
+  <link rel="stylesheet" href="kesh.css"/>
+  
+</head>
+<script>
+  let currentSlide = 0;
+  const slides = document.querySelectorAll('.slide');
+
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      slide.classList.toggle('active', i === index);
+    });
+  }
+
+  function nextSlide() {
+    currentSlide = (currentSlide + 1) % slides.length;
+    showSlide(currentSlide);
+  }
+
+  // Auto change every 5 seconds
+  setInterval(nextSlide, 5000);
+</script>
+
+<script>
+  let currentIndex = 0;
+  const cards = document.querySelectorAll('.testimonial-card');
+  const dots = document.querySelectorAll('.dot');
+
+  function showTestimonial(index) {
+    cards.forEach((card, i) => {
+      card.classList.toggle('active', i === index);
+      dots[i].classList.toggle('active', i === index);
+    });
+  }
+
+  function nextTestimonial() {
+    currentIndex = (currentIndex + 1) % cards.length;
+    showTestimonial(currentIndex);
+  }
+
+  // Auto-scroll every 5 seconds
+  setInterval(nextTestimonial, 5000);
+
+  // Dot controls
+  dots.forEach((dot, i) => {
+    dot.addEventListener('click', () => {
+      currentIndex = i;
+      showTestimonial(currentIndex);
+    });
+  });
+</script>
+
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+     <a href="index.html" class="logo">
+  <img src= "C:\Users\Aaron C\OneDrive\Desktop\kasule\imges\images\Copilot_20251128_221328.png"alt="Kesha Fresh Logo" class="logo-img">
+  <!-- Mobile App Icon -->
+<link rel="apple-touch-icon" href="images/kesha-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kesha Fresh">
+<meta name="theme-color" content="#4CAF50">
+
+</a>
+
+      <ul>
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <!-- Hero with Slider -->
+<section class="home-hero">
+  <div class="slider">
+    <div class="slides">
+      <div class="slide active" style="background-image: url('images/hero1.jpg');"></div>
+      <div class="slide" style="background-image: url('images/hero2.jpg');"></div>
+      <div class="slide" style="background-image: url('images/hero3.jpg');"></div>
+    </div>
+    <div class="overlay">
+      <div class="container hero-content">
+        <h1>Welcome to Kesha Fresh</h1>
+        <p>Farm‑fresh fruits delivered straight to your doorstep.</p>
+        <div class="hero-actions">
+          <a href="services.html" class="btn btn-primary">Shop Fruits</a>
+          <a href="about.html" class="btn btn-secondary">Learn More</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Why Choose Kesha Fresh Section -->
+<section class="section alt why-choose">
+  <div class="container">
+    <div class="section-header">
+      <h2>Why Choose Kesha Fresh?</h2>
+      <p>We deliver freshness, trust, and quality straight to your table.</p>
+    </div>
+
+    <div class="choose-grid">
+      <div class="choose-card">
+        <i class="fas fa-leaf"></i>
+        <h3>Fresh & Local</h3>
+        <p>All our fruits are sourced directly from trusted Ugandan farmers.</p>
+      </div>
+      <div class="choose-card">
+        <i class="fas fa-truck"></i>
+        <h3>Fast Delivery</h3>
+        <p>Get your fruits and juices delivered quickly and reliably.</p>
+      </div>
+      <div class="choose-card">
+        <i class="fas fa-heart"></i>
+        <h3>Customer Love</h3>
+        <p>We’re committed to building trust and delighting every customer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+      <ul class="checklist">
+        <li>🌱 Natural ripening — no chemicals</li>
+        <li>🚚 Same‑day delivery in Rubaga and Central Region</li>
+        <li>💚 Supporting local farmers and communities</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Featured Fruits -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Fruits</h2>
+        <p>Hand‑picked, quality‑assured, and always in season.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="C:\Users\Aaron C\OneDrive\Desktop\kasule\imges\images\gabriel-yuji-Kr6Z_AbeItk-unsplash.jpg"alt="Pineapple"/>
+          <div class="card-body">
+            <h3>Pineapple</h3>
+            <p>Sweet, juicy, and perfect for juice or salads.</p>
+            <div class="price">UGX 4,500</div>
+            <button class="btn btn-primary">Add to cart</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="C:\Users\Aaron C\OneDrive\Desktop\kasule\imges\images\eiliv-aceron-R6qyvAySjOU-unsplash.jpg" alt="Bananas"/>
+          <div class="card-body">
+            <h3>Bananas</h3>
+            <p>Creamy texture and natural sweetness — great for snacks and smoothies.</p>
+            <div class="price">UGX 3,000</div>
+            <button class="btn btn-primary">Add to cart</button>
+          </div>
+        </article>
+        <article class="card">
+          <img src="C:\Users\Aaron C\OneDrive\Desktop\kasule\imges\images\desirae-hayes-vitor-vxtBBfMTMZ0-unsplash.jpg" alt="Mangoes"/>
+          <div class="card-body">
+            <h3>Mangoes</h3>
+            <p>Fragrant and rich — Uganda’s favorite fruit.</p>
+            <div class="price">UGX 6,000</div>
+            <button class="btn btn-primary">Add to cart</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- Special Offer Banner -->
+<section class="special-offer">
+  <div class="container offer-content">
+    <h2>🍊 Special Offer!</h2>
+    <p>Get <strong>20% OFF</strong> all fruit boxes this week only.</p>
+    <a href="services.html" class="btn btn-primary">Shop Now</a>
+  </div>
+</section>
+<!-- Mission Section -->
+<section class="section alt mission">
+  <div class="container">
+    <div class="section-header">
+      <h2>Our Mission</h2>
+      <p>Bringing freshness, health, and happiness to every home in Kampala.</p>
+    </div>
+    <div class="mission-grid">
+      <div class="mission-card">
+        <i class="fas fa-leaf"></i>
+        <h3>Freshness</h3>
+        <p>We source directly from local farmers to guarantee natural ripeness.</p>
+      </div>
+      <div class="mission-card">
+        <i class="fas fa-heart"></i>
+        <h3>Health</h3>
+        <p>Our juices and fruits are packed with nutrients for a healthier lifestyle.</p>
+      </div>
+      <div class="mission-card">
+        <i class="fas fa-smile"></i>
+        <h3>Happiness</h3>
+        <p>We believe fresh food brings joy — and we deliver that joy daily.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter Section -->
+<section class="newsletter">
+  <div class="container newsletter-content">
+    <h2>Stay Updated</h2>
+    <p>Subscribe to get weekly offers, recipes, and fresh news from Kesha Fresh.</p>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit" class="btn-primary">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+  <!-- Testimonials Carousel -->
+<section class="section alt">
+  <div class="container testimonials">
+    <div class="section-header">
+      <h2>What Our Customers Say</h2>
+      <p>Real stories from people who love Kesha Fresh.</p>
+    </div>
+
+    <div class="testimonial-carousel">
+      <div class="testimonial-card active">
+        <p>"Kesha Fresh delivers the sweetest mangoes I’ve ever tasted. Always fresh and on time!"</p>
+        <h4>— Sarah N.</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>"Their juice bar is my go‑to after workouts. Healthy, refreshing, and full of flavor."</p>
+        <h4>— James K.</h4>
+      </div>
+      <div class="testimonial-card">
+        <p>"I love their subscription boxes. Every week feels like a surprise gift of freshness."</p>
+        <h4>— Anita M.</h4>
+      </div>
+    </div>
+    <!-- Featured Recipes Section -->
+<section class="section alt recipes">
+  <div class="container">
+    <div class="section-header">
+      <h2>Featured Recipes</h2>
+      <p>Try our favorite fruit blends and smoothies at home.</p>
+    </div>
+
+    <div class="recipes-grid">
+      <div class="recipe-card">
+        <img src="C:\Users\Aaron C\OneDrive\Desktop\kasule\imges\images\eiliv-aceron-6oyEf9DkIBI-unsplash.jpg" alt="Tropical Sunrise Smoothie">
+        <div class="recipe-body">
+          <h3>Tropical Sunrise</h3>
+          <p>A refreshing blend of mango, pineapple, and orange juice.</p>
+          <button class="btn-primary">View Recipe</button>
+        </div>
+      </div>
+      <div class="recipe-card">
+        <img src="C:\Users\Aaron C\OneDrive\Desktop\kasule\imges\images\roberto-patti-P-Ffgi36TP4-unsplash.jpg" alt="Green Detox Juice">
+        <div class="recipe-body">
+          <h3>Green Detox</h3>
+          <p>Spinach, cucumber, apple, and lemon for a healthy cleanse.</p>
+          <button class="btn-primary">View Recipe</button>
+        </div>
+      </div>
+      <div class="recipe-card">
+        <img src="C:\Users\Aaron C\OneDrive\Desktop\kasule\imges\images\sunny-nguyen-dA70N1T5xQk-unsplash.jpg" alt="Berry Blast Smoothie">
+        <div class="recipe-body">
+          <h3>Berry Blast</h3>
+          <p>Strawberries, blueberries, and banana with a touch of honey.</p>
+          <button class="btn-primary">View Recipe</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Carousel Controls -->
+    <div class="carousel-controls">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3>Kesha Fresh</h3>
+        <p>Fresh fruits, fresh ideas — serving Uganda with health and flavor.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><strong>Phone:</strong> +256 700 123 456</p>
+        <p><strong>Email:</strong> info@keshafresh.com</p>
+        <p><strong>Location:</strong> Rubaga, Kampala</p>
+      </div>
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Kesha Fresh. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.classList.toggle('active', i === index);
+      });
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+    }
+
+    // Show first slide
+    showSlide(currentSlide);
+
+    // Auto change every 5 seconds
+    setInterval(nextSlide, 5000);
+  });
+</script>
+
+</body>
+</html>
